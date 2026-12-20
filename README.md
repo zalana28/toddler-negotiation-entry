@@ -1,7 +1,9 @@
 # Toddler Negotiation — Toddler's One-Line Negotiation
 
-![rank](https://make.fun/badge/zalana28/toddler-negotiation-entry/rank.svg)
-![reward](https://make.fun/badge/zalana28/toddler-negotiation-entry/reward.svg)
+[![make.fun bounty](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65.svg)](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65)
+![rank](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/zalana28/toddler-negotiation-entry/rank.svg)
+![reward](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/zalana28/toddler-negotiation-entry/reward.svg)
+
 
 Bounty: https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65
 

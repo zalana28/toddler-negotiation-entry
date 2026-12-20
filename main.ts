@@ -1,3 +1,4 @@
+// Toddler logic: eyes are only practicing, so more stories are required.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
